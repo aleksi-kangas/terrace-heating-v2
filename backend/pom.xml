@@ -44,7 +44,7 @@
     <lombok.version>1.18.48</lombok.version>
     <nifty.modbus.version>1.6.0</nifty.modbus.version>
     <paho.mqttv5.client.version>1.2.5</paho.mqttv5.client.version>
-    <postgresql.version>42.7.14</postgresql.version>
+    <postgresql.version>42.7.15</postgresql.version>
     <spring.boot.version>4.2.0</spring.boot.version>
 
     <!-- Plugin versions -->
