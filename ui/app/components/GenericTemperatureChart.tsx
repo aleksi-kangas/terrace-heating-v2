@@ -103,6 +103,10 @@ const GenericTemperatureChart = ({
             domain: xAxisDomain,
             height: 60,
             interval: xAxisTickInterval,
+            tick: {  // transform is omitted because Mantine/Recharts does not work for some reason, producing horizontal labels
+              fontSize: 12,
+              fill: 'currentColor',
+            },
             tickFormatter: (v) => tickLabelFormatter(v, isMobile),
             tickMargin: 30,
             ticks: xAxisTicks,

@@ -129,6 +129,10 @@ const CompressorDutyCycleChart = ({
                 domain: xAxisDomain,
                 height: 40,
                 interval: xAxisTickInterval,
+                tick: {  // transform is omitted because Mantine/Recharts does not work for some reason, producing horizontal labels
+                  fontSize: 12,
+                  fill: 'currentColor',
+                },
                 tickFormatter: (v) => tickLabelFormatter(v, isMobile),
                 tickMargin: 30,
                 ticks: xAxisTicks,
